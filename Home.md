@@ -1,7 +1,7 @@
-[1]: https://bytebucket.org/bestchai/shiviz/wiki/images/shiVizOverview.png "ShiViz overview."
-[2]: https://bytebucket.org/bestchai/shiviz/wiki/images/shiViz.png "ShiViz."
-[3]: https://bytebucket.org/bestchai/shiviz/wiki/images/hidingHosts.png "Hiding hosts."
-[4]: https://bytebucket.org/bestchai/shiviz/wiki/images/localEvents.png "Local events collapsing."
+[1]: https://raw.githubusercontent.com/wiki/DistributedClocks/shiviz/images/shiVizOverview.png "ShiViz overview."
+[2]: https://raw.githubusercontent.com/wiki/DistributedClocks/shiviz/images/shiViz.png "ShiViz."
+[3]: https://raw.githubusercontent.com/wiki/DistributedClocks/shiviz/images/hidingHosts.png "Hiding hosts."
+[4]: https://raw.githubusercontent.com/wiki/DistributedClocks/shiviz/images/localEvents.png "Local events collapsing."
 
 ### Table of Contents
 
