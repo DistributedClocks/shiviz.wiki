@@ -11,7 +11,7 @@ With respect to program flow, the visualization could be structured as follows:
  * Circles on a file/class lifeline represent entry and exit points for invoked functions
  * Lines between these points indicate function calls and returns
 
-![program_flow.png](https://bitbucket.org/repo/Mdo7jn/images/4014167352-program_flow.png)
+![program_flow.png](https://raw.githubusercontent.com/wiki/DistributedClocks/shiviz/images/program_flow.png)
 
 Another approach would be as follows:
 
