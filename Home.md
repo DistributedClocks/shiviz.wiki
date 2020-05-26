@@ -3,12 +3,7 @@
 [3]: https://raw.githubusercontent.com/wiki/DistributedClocks/shiviz/images/hidingHosts.png "Hiding hosts."
 [4]: https://raw.githubusercontent.com/wiki/DistributedClocks/shiviz/images/localEvents.png "Local events collapsing."
 
-### Table of Contents
-
-[TOC]
-
 ![ShiViz overview.][1]
-
 
 # Introduction
 ----
