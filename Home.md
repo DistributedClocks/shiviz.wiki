@@ -103,7 +103,7 @@ The motifs currently supported are described briefly below. For a more formal de
 ## Request-Response ##
 A request response motif is a communication pattern between two hosts where one host sends a message to a second host, and the second host then sends something back to the first host.
 
-![requestresponse.png](https://bitbucket.org/repo/Mdo7jn/images/1881409131-requestresponse.png)
+![requestresponse.png](https://raw.githubusercontent.com/wiki/DistributedClocks/shiviz/images/requestresponse.png)
 
 Shown above is an example of a request-response motif. The blue host requests data from the peach colored host.
 
@@ -116,7 +116,7 @@ Request-response motifs must satisfy the following:
 ## Broadcast ##
 Intuitively, a broadcast motif is a communication pattern where a host sends messages to other hosts in quick succession.
 
-![broadcast.png](https://bitbucket.org/repo/Mdo7jn/images/68776429-broadcast.png)
+![broadcast.png](https://raw.githubusercontent.com/wiki/DistributedClocks/shiviz/images/broadcast.png)
 
 Shown above is an example of a broadcast motif, with the green host sending messages to the others. Broadcast motifs must meet the following requirements:
 
